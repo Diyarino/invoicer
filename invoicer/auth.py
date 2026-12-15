@@ -106,13 +106,13 @@ def login_screen(cfg: AuthSettings) -> None:
     cfg : AuthSettings
         Login configuration.
     """
-    st.html(
-        '<div class="nmm-login-bg"><div class="g"></div><i class="o o1"></i><i class="o o2"></i><i class="o o3"></i>'
-        '<span class="float" style="left:7%;top:62%;animation-delay:-1s">✓ XML valide</span>'
-        '<span class="float" style="left:36%;top:14%;animation-delay:-3s">RE-2026-0042</span>'
-        '<span class="float" style="left:44%;top:80%;animation-delay:-5s">€ 4.280,00 · bezahlt</span>'
-        '<span class="float" style="left:20%;top:90%;animation-delay:-2s">EN 16931</span></div>'
-    )
+    # st.html(
+    #     '<div class="nmm-login-bg"><div class="g"></div><i class="o o1"></i><i class="o o2"></i><i class="o o3"></i>'
+    #     '<span class="float" style="left:7%;top:62%;animation-delay:-1s">✓ XML valide</span>'
+    #     '<span class="float" style="left:36%;top:14%;animation-delay:-3s">RE-2026-0042</span>'
+    #     '<span class="float" style="left:44%;top:80%;animation-delay:-5s">€ 4.280,00 · bezahlt</span>'
+    #     '<span class="float" style="left:20%;top:90%;animation-delay:-2s">EN 16931</span></div>'
+    # )
     left, right = st.columns([1.2, 1], gap="large")
     with left:
         st.html(
