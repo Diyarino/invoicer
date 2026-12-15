@@ -1,0 +1,5 @@
+streamlit>=1.68
+pandas>=2.2
+boto3>=1.34
+drafthorse>=2.3
+reportlab>=4.2
