@@ -130,7 +130,7 @@ def build_xml(invoice: Invoice) -> bytes:
     doc.header.type_code = "380"
     doc.header.issue_date_time = invoice.issue_date
     if invoice.notes:
-        doc.notes.add(IncludedNote(content=invoice.notes))
+        doc.header.notes.add(IncludedNote(content=invoice.notes))
     agreement = doc.trade.agreement
     _fill_party(agreement.seller, invoice.seller, with_contact=True)
     if invoice.seller.vat_id:
