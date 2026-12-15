@@ -275,7 +275,7 @@ def build_pdf(invoice: Invoice) -> bytes:
     ]))  # fmt: skip
     story += [meta_table, Spacer(1, 8 * mm)]
 
-    rows = [[_p(h, head) for h in ("Pos.", "Beschreibung", "Menge", "Einzelpreis", "USt", "Netto")]]
+    rows = [[_p(h, head) for h in ("N", "Beschreibung", "Menge", "Einzelpreis", "USt", "Netto")]]
     unit_names = {code: name for name, code in UNITS.items()}
     for pos, item in enumerate(invoice.items, start=1):
         rows.append([
